@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>my_profile.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> or <div class="page"></div> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="宮本-一路-ichiro-miyamoto">宮本 一路 (Ichiro Miyamoto)</h1>
+<h2 id="概要">概要</h2>
+<p>数学科で培った論理的な抽象化能力を基盤とし、AI技術を駆使して事業価値を最大化することに執着するエンジニアです。個人での収益化から3万人規模の製品運営、企業でのAI導入支援まで、技術を社会実装し利益を生むプロセスに一貫して関わっています。</p>
+<h2 id="基本情報">基本情報</h2>
+<ul>
+<li><strong>学歴:</strong> 早稲田大学 基幹理工学部 数学科 3年生（休学中）</li>
+<li><strong>専門:</strong> 解析学、線形代数、統計学を基礎とした論理設計、AI実装</li>
+<li><strong>役割:</strong> 製品責任者、フルスタックエンジニア</li>
+<li><strong>連絡先:</strong> <a href="https://github.com/ichiro16go">GitHub</a> / <a href="https://qiita.com/ichiro16go">Qiita</a> / <a href="https://portfolio.ichi1-9adgjm.workers.dev/">Portfolio</a></li>
+</ul>
+<h2 id="実務活動実績">実務・活動実績</h2>
+<h3 id="1-ai議事録会議評価サービス-個人事業">1. AI議事録・会議評価サービス (個人事業)</h3>
+<p><strong>概要:</strong> AIを用いて会議の質を可視化する企業向けサービスの開発および運営。</p>
+<ul>
+<li><strong>成果:</strong> 累計20社への導入、単月黒字化を達成。最大利用者数300名以上。</li>
+<li><strong>技術的貢献:</strong>
+<ul>
+<li>複雑度を数学的に定式化し、AIモデルを動的に振り分ける機能を実装。精度を維持しつつ計算費用を約40%削減。</li>
+<li>現場調査に基づき、AIによる評価機能を実装し製品の差別化を実現。</li>
+</ul>
+</li>
+</ul>
+<h3 id="2-早稲田大学向け履修管理アプリ-わせジュール-運営開発">2. 早稲田大学向け履修管理アプリ わせジュール (運営・開発)</h3>
+<p><strong>概要:</strong> 早稲田大学の学生向け時間割・履修計画管理製品。</p>
+<ul>
+<li><strong>成果:</strong> 利用者数を2,000名から30,000名へ拡大。学内占有率約6割を達成。</li>
+<li><strong>技術的貢献:</strong>
+<ul>
+<li>卒業までの道筋を自動生成する機能や、最適化計算を用いた履修計画の提案機能を実装。</li>
+<li>利用者の要望分析に基づきUIを抜本的に改善し、広報と連動した機能展開を主導。</li>
+</ul>
+</li>
+</ul>
+<h3 id="3-株式会社光通信-ai活用エンジニア">3. 株式会社光通信 (AI活用エンジニア)</h3>
+<p><strong>概要:</strong> 社長室直下でのAI活用および業務自動化。</p>
+<ul>
+<li>社内の業務効率化を目的としたAIツールの設計および開発を担当。</li>
+</ul>
+<h3 id="4-株式会社epark-開発管理pm">4. 株式会社EPARK (開発管理・PM)</h3>
+<p><strong>概要:</strong> AI導入による開発体制の変革支援。</p>
+<ul>
+<li>開発工程へのAI導入や、製品管理業務を通じた組織の生産性向上に貢献。</li>
+</ul>
+<h2 id="技術的強み">技術的強み</h2>
+<ul>
+<li><strong>数学的思考の応用:</strong> 複雑な事象を論理的に構造化し、AIが処理しやすい疎結合な設計を行う能力。</li>
+<li><strong>AI駆動開発:</strong> 最新のAIを開発工程に深く統合し、少人数で圧倒的な速度を実現する手法。</li>
+<li><strong>事業視点の技術選定:</strong> 単なる技術的好奇心ではなく、費用対効果に基づき最適な技術を選択する姿勢。</li>
+</ul>
+<h2 id="技術スタック経験年数-2026年5月時点">技術スタック・経験年数 (2026年5月時点)</h2>
+<ul>
+<li><strong>言語:</strong> TypeScript (3年), Python (2年), SQL</li>
+<li><strong>基盤・枠組み:</strong> React / React Native (3年), Next.js (2年), Tailwind CSS</li>
+<li><strong>外部サービス:</strong> Supabase (3年), Cloudflare Workers (3年), Vercel</li>
+<li><strong>AI技術:</strong> OpenAI / Anthropic API (2年), Whisper, PyTorch (基礎)</li>
+<li><strong>開発管理:</strong> Git / GitHub (3年), 製品管理全般</li>
+</ul>
+
+</body>
+</html>

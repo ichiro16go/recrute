@@ -1,0 +1,1866 @@
+request-sale: no such item
+request-sale: no such item
+register-item: 1
+request-sale: no such item
+complete-sale: no such sale
+complete-sale: no such sale
+register-item: 2
+register-item: 3
+request-sale: too expensive price
+register-item: 4
+complete-sale: no such sale
+register-item: 5
+request-sale: too expensive price
+request-sale: 1
+request-sale: too expensive price
+request-sale: too cheap price
+register-item: 6
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: permission expired
+register-item: 7
+register-item: too cheap price
+complete-sale: permission expired
+register-item: 8
+request-sale: 2
+request-sale: 3
+register-item: too cheap price
+request-sale: too expensive price
+register-item: 9
+complete-sale: ok
+request-sale: 4
+complete-sale: ok
+request-sale: too expensive price
+register-item: 10
+complete-sale: permission expired
+complete-sale: ok
+request-sale: 5
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 6
+register-item: 11
+register-item: 12
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 7
+register-item: 13
+complete-sale: ok
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 8
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: too expensive price
+complete-sale: no such sale
+register-item: 14
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 9
+request-sale: too expensive price
+request-sale: too expensive price
+complete-sale: ok
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: 15
+complete-sale: permission expired
+request-sale: 10
+request-sale: 11
+request-sale: too cheap price
+register-item: 16
+complete-sale: ok
+complete-sale: permission expired
+request-sale: no such item
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 12
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: no such sale
+register-item: 17
+request-sale: too cheap price
+register-item: 18
+request-sale: 13
+complete-sale: ok
+request-sale: too expensive price
+request-sale: no such item
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 14
+complete-sale: ok
+register-item: 19
+register-item: 20
+complete-sale: permission expired
+register-item: 21
+register-item: 22
+request-sale: 15
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 16
+request-sale: 17
+request-sale: 18
+register-item: 23
+register-item: duplicated item
+complete-sale: ok
+request-sale: too expensive price
+register-item: duplicated item
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 24
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 19
+request-sale: 20
+request-sale: too expensive price
+request-sale: 21
+request-sale: 22
+register-item: 25
+complete-sale: ok
+register-item: 26
+complete-sale: permission expired
+register-item: 27
+complete-sale: permission expired
+request-sale: 23
+register-item: duplicated item
+complete-sale: no such sale
+request-sale: 24
+register-item: 28
+complete-sale: ok
+request-sale: 25
+request-sale: too expensive price
+register-item: 29
+register-item: 30
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: ok
+request-sale: 26
+complete-sale: ok
+request-sale: 27
+complete-sale: ok
+request-sale: too cheap price
+request-sale: too expensive price
+complete-sale: permission expired
+register-item: too cheap price
+request-sale: 28
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 29
+register-item: 31
+register-item: 32
+request-sale: too expensive price
+request-sale: 30
+request-sale: 31
+complete-sale: no such sale
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: ok
+complete-sale: ok
+complete-sale: no such sale
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 32
+request-sale: too cheap price
+register-item: 33
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 33
+register-item: 34
+register-item: too cheap price
+complete-sale: ok
+request-sale: 34
+request-sale: 35
+complete-sale: ok
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 36
+request-sale: too cheap price
+register-item: 35
+register-item: 36
+request-sale: 37
+register-item: 37
+request-sale: too cheap price
+register-item: 38
+request-sale: 38
+request-sale: 39
+request-sale: 40
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: ok
+request-sale: 41
+complete-sale: ok
+request-sale: too expensive price
+request-sale: too cheap price
+request-sale: too cheap price
+complete-sale: ok
+register-item: 39
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 42
+complete-sale: ok
+request-sale: too expensive price
+request-sale: 43
+request-sale: too expensive price
+complete-sale: ok
+request-sale: 44
+request-sale: 45
+complete-sale: ok
+complete-sale: no such sale
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 40
+request-sale: 46
+request-sale: too expensive price
+request-sale: 47
+request-sale: 48
+request-sale: 49
+complete-sale: no such sale
+register-item: 41
+request-sale: 50
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 51
+register-item: 42
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 52
+complete-sale: no such sale
+complete-sale: ok
+register-item: 43
+complete-sale: permission expired
+request-sale: 53
+request-sale: 54
+request-sale: 55
+complete-sale: ok
+complete-sale: ok
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: 44
+complete-sale: permission expired
+register-item: 45
+request-sale: too cheap price
+register-item: 46
+request-sale: 56
+request-sale: 57
+request-sale: too expensive price
+register-item: 47
+complete-sale: permission expired
+complete-sale: ok
+request-sale: 58
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: 59
+complete-sale: no such sale
+request-sale: 60
+register-item: duplicated item
+complete-sale: ok
+request-sale: too cheap price
+request-sale: too expensive price
+register-item: 48
+complete-sale: permission expired
+complete-sale: no such sale
+request-sale: 61
+complete-sale: ok
+register-item: 49
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 62
+request-sale: too expensive price
+register-item: 50
+register-item: duplicated item
+complete-sale: permission expired
+register-item: too cheap price
+complete-sale: permission expired
+register-item: 51
+register-item: 52
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: permission expired
+register-item: 53
+request-sale: too expensive price
+request-sale: 63
+request-sale: 64
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: ok
+register-item: 54
+request-sale: 65
+complete-sale: ok
+register-item: 55
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 56
+request-sale: too expensive price
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 57
+request-sale: too expensive price
+request-sale: 66
+request-sale: 67
+register-item: 58
+complete-sale: ok
+register-item: 59
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 68
+request-sale: 69
+request-sale: 70
+request-sale: 71
+request-sale: too cheap price
+complete-sale: ok
+request-sale: no such item
+request-sale: 72
+complete-sale: ok
+complete-sale: ok
+request-sale: 73
+complete-sale: ok
+register-item: 60
+complete-sale: ok
+complete-sale: ok
+request-sale: 74
+register-item: 61
+request-sale: too expensive price
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: no such sale
+request-sale: 75
+register-item: 62
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: too cheap price
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 76
+request-sale: 77
+complete-sale: ok
+register-item: 63
+request-sale: too expensive price
+register-item: 64
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 78
+complete-sale: permission expired
+request-sale: 79
+complete-sale: ok
+complete-sale: ok
+request-sale: too cheap price
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 65
+request-sale: 80
+request-sale: too expensive price
+complete-sale: ok
+register-item: duplicated item
+register-item: 66
+request-sale: 81
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 82
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 83
+request-sale: 84
+complete-sale: ok
+request-sale: 85
+complete-sale: permission expired
+request-sale: 86
+register-item: 67
+request-sale: too expensive price
+request-sale: 87
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 88
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 89
+request-sale: 90
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 91
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 92
+complete-sale: permission expired
+request-sale: 93
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 94
+request-sale: 95
+complete-sale: ok
+complete-sale: ok
+request-sale: 96
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 97
+complete-sale: ok
+request-sale: 98
+request-sale: 99
+complete-sale: no such sale
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: ok
+request-sale: too expensive price
+request-sale: 100
+complete-sale: permission expired
+request-sale: 101
+complete-sale: no such sale
+register-item: 68
+complete-sale: no such sale
+register-item: 69
+request-sale: 102
+complete-sale: ok
+request-sale: 103
+request-sale: 104
+complete-sale: ok
+complete-sale: ok
+request-sale: 105
+register-item: 70
+complete-sale: ok
+complete-sale: ok
+register-item: 71
+request-sale: too expensive price
+request-sale: 106
+register-item: 72
+request-sale: too expensive price
+register-item: too cheap price
+request-sale: too expensive price
+register-item: 73
+register-item: 74
+complete-sale: ok
+complete-sale: no such sale
+register-item: 75
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 107
+request-sale: 108
+complete-sale: ok
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: 109
+request-sale: 110
+register-item: 76
+request-sale: 111
+register-item: 77
+complete-sale: ok
+complete-sale: ok
+request-sale: too cheap price
+request-sale: 112
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too cheap price
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 113
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 114
+request-sale: 115
+request-sale: 116
+complete-sale: permission expired
+complete-sale: no such sale
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: unauthorized operation
+request-sale: 117
+complete-sale: permission expired
+request-sale: 118
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 119
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 120
+complete-sale: permission expired
+complete-sale: ok
+register-item: 78
+complete-sale: ok
+complete-sale: ok
+request-sale: 121
+request-sale: 122
+request-sale: 123
+complete-sale: permission expired
+register-item: 79
+request-sale: 124
+register-item: 80
+complete-sale: no such sale
+register-item: 81
+request-sale: 125
+register-item: 82
+request-sale: 126
+complete-sale: ok
+request-sale: 127
+complete-sale: ok
+complete-sale: ok
+request-sale: 128
+request-sale: 129
+complete-sale: no such sale
+complete-sale: ok
+request-sale: 130
+register-item: 83
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: ok
+request-sale: 131
+request-sale: 132
+complete-sale: ok
+register-item: 84
+complete-sale: permission expired
+register-item: 85
+complete-sale: permission expired
+register-item: too cheap price
+request-sale: too cheap price
+request-sale: 133
+register-item: 86
+request-sale: too expensive price
+register-item: 87
+register-item: 88
+request-sale: 134
+request-sale: 135
+register-item: 89
+complete-sale: permission expired
+complete-sale: no such sale
+register-item: duplicated item
+request-sale: 136
+complete-sale: permission expired
+register-item: 90
+request-sale: too expensive price
+register-item: 91
+request-sale: too cheap price
+request-sale: 137
+request-sale: too cheap price
+request-sale: 138
+complete-sale: ok
+request-sale: 139
+register-item: 92
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+complete-sale: no such sale
+complete-sale: permission expired
+register-item: 93
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 94
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 140
+register-item: too cheap price
+complete-sale: ok
+request-sale: too expensive price
+request-sale: 141
+complete-sale: permission expired
+register-item: 95
+request-sale: 142
+register-item: 96
+complete-sale: ok
+complete-sale: ok
+request-sale: 143
+request-sale: too cheap price
+register-item: 97
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 144
+register-item: 98
+complete-sale: ok
+register-item: 99
+register-item: 100
+register-item: 101
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+register-item: 102
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: 145
+register-item: too cheap price
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 146
+register-item: 103
+register-item: 104
+register-item: 105
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 147
+request-sale: too cheap price
+register-item: 106
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: too cheap price
+request-sale: 148
+complete-sale: ok
+request-sale: too cheap price
+request-sale: too expensive price
+complete-sale: permission expired
+register-item: 107
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 149
+complete-sale: permission expired
+request-sale: 150
+register-item: 108
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: permission expired
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 151
+request-sale: 152
+complete-sale: ok
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 153
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 154
+request-sale: 155
+request-sale: 156
+request-sale: 157
+register-item: too cheap price
+request-sale: too expensive price
+request-sale: 158
+complete-sale: permission expired
+request-sale: 159
+complete-sale: no such sale
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 109
+request-sale: 160
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: ok
+register-item: 110
+complete-sale: permission expired
+register-item: 111
+register-item: 112
+complete-sale: permission expired
+register-item: duplicated item
+request-sale: 161
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 162
+complete-sale: ok
+request-sale: 163
+complete-sale: ok
+request-sale: 164
+register-item: 113
+request-sale: 165
+request-sale: 166
+request-sale: too expensive price
+request-sale: 167
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 168
+register-item: duplicated item
+request-sale: too expensive price
+request-sale: 169
+complete-sale: permission expired
+request-sale: 170
+register-item: 114
+complete-sale: ok
+complete-sale: ok
+register-item: 115
+register-item: 116
+request-sale: 171
+register-item: 117
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: 172
+register-item: 118
+register-item: 119
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: no such sale
+complete-sale: permission expired
+request-sale: 173
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 120
+request-sale: too expensive price
+complete-sale: permission expired
+register-item: 121
+complete-sale: permission expired
+register-item: 122
+complete-sale: permission expired
+complete-sale: no such sale
+request-sale: too cheap price
+complete-sale: no such sale
+request-sale: 174
+complete-sale: ok
+request-sale: too cheap price
+request-sale: 175
+register-item: 123
+complete-sale: ok
+complete-sale: permission expired
+register-item: 124
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 125
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 126
+complete-sale: permission expired
+complete-sale: no such sale
+request-sale: 176
+register-item: too cheap price
+complete-sale: permission expired
+request-sale: 177
+request-sale: 178
+complete-sale: ok
+register-item: 127
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 179
+register-item: 128
+request-sale: 180
+complete-sale: permission expired
+register-item: too cheap price
+complete-sale: ok
+register-item: 129
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: no such sale
+complete-sale: ok
+register-item: 130
+request-sale: 181
+complete-sale: permission expired
+register-item: 131
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 132
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 182
+complete-sale: ok
+complete-sale: permission expired
+register-item: 133
+register-item: 134
+register-item: 135
+register-item: 136
+register-item: 137
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: duplicated item
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too cheap price
+register-item: 138
+request-sale: too expensive price
+request-sale: 183
+complete-sale: ok
+register-item: 139
+request-sale: 184
+register-item: 140
+register-item: 141
+request-sale: 185
+request-sale: 186
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 187
+request-sale: too cheap price
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 142
+request-sale: 188
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 189
+complete-sale: permission expired
+request-sale: 190
+request-sale: 191
+complete-sale: ok
+register-item: 143
+request-sale: 192
+request-sale: too expensive price
+request-sale: 193
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: too cheap price
+request-sale: 194
+request-sale: 195
+register-item: 144
+request-sale: too cheap price
+request-sale: 196
+complete-sale: permission expired
+request-sale: 197
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 145
+request-sale: too expensive price
+complete-sale: no such sale
+request-sale: 198
+register-item: duplicated item
+complete-sale: permission expired
+register-item: too cheap price
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: no such sale
+request-sale: 199
+register-item: 146
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 147
+register-item: too cheap price
+request-sale: too expensive price
+complete-sale: ok
+request-sale: too expensive price
+request-sale: 200
+request-sale: 201
+complete-sale: no such sale
+request-sale: 202
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 203
+complete-sale: ok
+complete-sale: no such sale
+request-sale: 204
+request-sale: 205
+register-item: duplicated item
+request-sale: too expensive price
+complete-sale: ok
+request-sale: 206
+register-item: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 207
+request-sale: 208
+complete-sale: ok
+request-sale: 209
+register-item: 148
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 149
+complete-sale: permission expired
+register-item: too cheap price
+register-item: duplicated item
+register-item: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: too cheap price
+register-item: 150
+request-sale: 210
+request-sale: 211
+register-item: 151
+complete-sale: unauthorized operation
+request-sale: too expensive price
+request-sale: 212
+request-sale: too cheap price
+request-sale: 213
+request-sale: 214
+request-sale: 215
+register-item: 152
+complete-sale: ok
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: unauthorized operation
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 216
+request-sale: too expensive price
+request-sale: 217
+register-item: 153
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 218
+complete-sale: ok
+request-sale: too cheap price
+register-item: 154
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 219
+request-sale: 220
+complete-sale: ok
+register-item: too cheap price
+request-sale: 221
+complete-sale: permission expired
+complete-sale: ok
+register-item: 155
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 222
+register-item: 156
+register-item: 157
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 223
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 224
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 158
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: permission expired
+register-item: 159
+request-sale: 225
+request-sale: 226
+complete-sale: ok
+request-sale: too cheap price
+request-sale: 227
+complete-sale: no such sale
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: 228
+complete-sale: permission expired
+complete-sale: ok
+request-sale: too expensive price
+request-sale: 229
+register-item: too cheap price
+request-sale: 230
+request-sale: 231
+complete-sale: permission expired
+request-sale: 232
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 160
+complete-sale: permission expired
+request-sale: 233
+complete-sale: ok
+complete-sale: permission expired
+request-sale: no such item
+complete-sale: permission expired
+register-item: too cheap price
+request-sale: 234
+register-item: 161
+register-item: 162
+complete-sale: permission expired
+request-sale: 235
+register-item: 163
+register-item: 164
+request-sale: 236
+register-item: 165
+request-sale: 237
+request-sale: too expensive price
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 238
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 166
+request-sale: 239
+request-sale: 240
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: 241
+complete-sale: permission expired
+request-sale: 242
+request-sale: 243
+request-sale: 244
+register-item: 167
+complete-sale: permission expired
+request-sale: 245
+register-item: 168
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 246
+request-sale: 247
+request-sale: 248
+complete-sale: ok
+register-item: too cheap price
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 249
+request-sale: 250
+request-sale: too cheap price
+request-sale: 251
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 252
+register-item: 169
+complete-sale: ok
+request-sale: too cheap price
+register-item: 170
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: duplicated item
+request-sale: 253
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: no such sale
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: 171
+request-sale: 254
+complete-sale: ok
+complete-sale: ok
+register-item: 172
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 173
+register-item: too cheap price
+request-sale: 255
+register-item: duplicated item
+register-item: 174
+complete-sale: permission expired
+request-sale: 256
+register-item: 175
+register-item: 176
+request-sale: too cheap price
+register-item: duplicated item
+register-item: 177
+register-item: duplicated item
+register-item: 178
+request-sale: 257
+complete-sale: permission expired
+request-sale: 258
+complete-sale: ok
+request-sale: 259
+request-sale: too cheap price
+complete-sale: ok
+request-sale: 260
+request-sale: 261
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 179
+request-sale: 262
+register-item: 180
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 263
+request-sale: too expensive price
+register-item: 181
+complete-sale: ok
+request-sale: 264
+complete-sale: ok
+request-sale: 265
+register-item: too cheap price
+complete-sale: permission expired
+register-item: 182
+request-sale: too cheap price
+request-sale: 266
+request-sale: 267
+request-sale: 268
+request-sale: too expensive price
+complete-sale: no such sale
+request-sale: 269
+complete-sale: ok
+register-item: 183
+register-item: too cheap price
+request-sale: 270
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 271
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: unauthorized operation
+request-sale: 272
+complete-sale: permission expired
+request-sale: 273
+request-sale: too cheap price
+request-sale: 274
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: 275
+register-item: 184
+register-item: 185
+complete-sale: no such sale
+request-sale: 276
+request-sale: too cheap price
+complete-sale: ok
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: too cheap price
+complete-sale: ok
+complete-sale: ok
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 277
+complete-sale: ok
+request-sale: 278
+request-sale: 279
+request-sale: too cheap price
+request-sale: 280
+request-sale: 281
+request-sale: 282
+request-sale: too cheap price
+complete-sale: no such sale
+request-sale: 283
+register-item: 186
+request-sale: 284
+request-sale: 285
+register-item: 187
+complete-sale: ok
+request-sale: 286
+request-sale: too expensive price
+request-sale: 287
+request-sale: 288
+request-sale: 289
+complete-sale: ok
+complete-sale: ok
+register-item: 188
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 290
+request-sale: 291
+complete-sale: ok
+complete-sale: ok
+complete-sale: no such sale
+complete-sale: ok
+register-item: 189
+request-sale: 292
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 293
+complete-sale: permission expired
+register-item: 190
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too cheap price
+register-item: 191
+complete-sale: permission expired
+register-item: 192
+complete-sale: permission expired
+register-item: too cheap price
+register-item: 193
+request-sale: 294
+request-sale: 295
+request-sale: 296
+request-sale: 297
+request-sale: 298
+request-sale: 299
+register-item: 194
+complete-sale: permission expired
+request-sale: 300
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: ok
+request-sale: 301
+register-item: 195
+complete-sale: permission expired
+complete-sale: ok
+request-sale: 302
+complete-sale: permission expired
+request-sale: 303
+request-sale: 304
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 196
+complete-sale: permission expired
+request-sale: 305
+request-sale: too cheap price
+request-sale: 306
+complete-sale: permission expired
+register-item: 197
+complete-sale: permission expired
+request-sale: 307
+complete-sale: unauthorized operation
+request-sale: 308
+request-sale: 309
+register-item: too cheap price
+complete-sale: no such sale
+complete-sale: ok
+request-sale: 310
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: too cheap price
+register-item: 198
+request-sale: 311
+complete-sale: ok
+request-sale: 312
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+register-item: 199
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: no such sale
+register-item: too cheap price
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: 200
+request-sale: 313
+complete-sale: permission expired
+request-sale: 314
+complete-sale: ok
+request-sale: 315
+complete-sale: permission expired
+request-sale: 316
+request-sale: too cheap price
+request-sale: 317
+complete-sale: permission expired
+register-item: 201
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 318
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 202
+register-item: 203
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 204
+request-sale: 319
+request-sale: 320
+request-sale: 321
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 322
+request-sale: 323
+request-sale: too expensive price
+register-item: duplicated item
+request-sale: too cheap price
+request-sale: 324
+request-sale: 325
+register-item: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+register-item: 205
+request-sale: 326
+request-sale: 327
+request-sale: 328
+register-item: too cheap price
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: unauthorized operation
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 329
+complete-sale: permission expired
+register-item: duplicated item
+register-item: 206
+request-sale: 330
+request-sale: too cheap price
+register-item: 207
+request-sale: 331
+complete-sale: ok
+complete-sale: unauthorized operation
+request-sale: 332
+complete-sale: ok
+request-sale: 333
+complete-sale: unauthorized operation
+request-sale: 334
+complete-sale: permission expired
+register-item: 208
+request-sale: 335
+request-sale: 336
+request-sale: too cheap price
+request-sale: 337
+request-sale: 338
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 339
+register-item: 209
+register-item: 210
+complete-sale: ok
+complete-sale: permission expired
+register-item: 211
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 212
+complete-sale: permission expired
+request-sale: 340
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 213
+complete-sale: ok
+request-sale: 341
+request-sale: 342
+request-sale: 343
+register-item: 214
+register-item: 215
+register-item: 216
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 217
+complete-sale: permission expired
+request-sale: 344
+request-sale: too cheap price
+register-item: 218
+request-sale: 345
+register-item: too cheap price
+complete-sale: ok
+register-item: 219
+complete-sale: permission expired
+complete-sale: ok
+request-sale: 346
+request-sale: 347
+complete-sale: ok
+request-sale: 348
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 220
+request-sale: too cheap price
+register-item: 221
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 222
+request-sale: 349
+complete-sale: ok
+register-item: 223
+request-sale: 350
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: 224
+complete-sale: ok
+request-sale: too cheap price
+register-item: 225
+request-sale: 351
+complete-sale: permission expired
+request-sale: 352
+complete-sale: ok
+request-sale: 353
+complete-sale: permission expired
+register-item: 226
+request-sale: 354
+complete-sale: ok
+request-sale: too expensive price
+register-item: 227
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: 355
+register-item: 228
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: 356
+request-sale: 357
+register-item: 229
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 358
+register-item: too cheap price
+request-sale: 359
+register-item: 230
+request-sale: 360
+complete-sale: ok
+complete-sale: no such sale
+register-item: 231
+request-sale: 361
+register-item: too cheap price
+request-sale: 362
+complete-sale: permission expired
+register-item: 232
+complete-sale: permission expired
+request-sale: 363
+complete-sale: permission expired
+request-sale: 364
+register-item: 233
+register-item: too cheap price
+complete-sale: ok
+complete-sale: ok
+request-sale: 365
+complete-sale: permission expired
+register-item: 234
+complete-sale: ok
+complete-sale: permission expired
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 235
+register-item: 236
+request-sale: 366
+request-sale: 367
+request-sale: 368
+complete-sale: ok
+request-sale: 369
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+register-item: 237
+request-sale: 370
+request-sale: too cheap price
+request-sale: 371
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: unauthorized operation
+request-sale: 372
+complete-sale: ok
+request-sale: too cheap price
+request-sale: 373
+request-sale: 374
+request-sale: 375
+request-sale: 376
+request-sale: 377
+request-sale: too expensive price
+request-sale: 378
+request-sale: 379
+complete-sale: permission expired
+request-sale: 380
+complete-sale: permission expired
+request-sale: 381
+request-sale: too expensive price
+complete-sale: ok
+request-sale: too cheap price
+complete-sale: ok
+register-item: 238
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: 239
+register-item: 240
+complete-sale: no such sale
+request-sale: 382
+request-sale: too cheap price
+request-sale: 383
+register-item: 241
+complete-sale: permission expired
+request-sale: 384
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: ok
+request-sale: too expensive price
+complete-sale: ok
+register-item: 242
+register-item: 243
+request-sale: 385
+register-item: 244
+request-sale: too expensive price
+request-sale: 386
+request-sale: 387
+complete-sale: permission expired
+register-item: 245
+complete-sale: permission expired
+request-sale: 388
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 246
+complete-sale: permission expired
+complete-sale: ok
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 389
+register-item: 247
+request-sale: 390
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: too expensive price
+register-item: 248
+register-item: too cheap price
+complete-sale: ok
+register-item: 249
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 250
+request-sale: too expensive price
+request-sale: 391
+request-sale: 392
+request-sale: too cheap price
+complete-sale: ok
+register-item: 251
+request-sale: 393
+complete-sale: permission expired
+request-sale: 394
+request-sale: 395
+request-sale: 396
+complete-sale: permission expired
+register-item: too cheap price
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too cheap price
+request-sale: too cheap price
+complete-sale: permission expired
+register-item: 252
+request-sale: too cheap price
+register-item: 253
+request-sale: 397
+request-sale: 398
+register-item: 254
+register-item: 255
+request-sale: too expensive price
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 399
+request-sale: 400
+request-sale: 401
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: too cheap price
+register-item: 256
+complete-sale: no such sale
+request-sale: too cheap price
+request-sale: 402
+request-sale: too cheap price
+request-sale: 403
+register-item: 257
+request-sale: too cheap price
+complete-sale: ok
+register-item: duplicated item
+request-sale: 404
+request-sale: 405
+complete-sale: ok
+complete-sale: ok
+complete-sale: unauthorized operation
+complete-sale: permission expired
+register-item: 258
+complete-sale: no such sale
+complete-sale: no such sale
+request-sale: 406
+complete-sale: unauthorized operation
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: 407
+register-item: 259
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 408
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: 409
+request-sale: too cheap price
+request-sale: too expensive price
+request-sale: 410
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: ok
+complete-sale: permission expired
+request-sale: 411
+complete-sale: ok
+register-item: too cheap price
+register-item: 260
+register-item: 261
+request-sale: 412
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 262
+request-sale: too cheap price
+request-sale: 413
+request-sale: 414
+request-sale: too expensive price
+register-item: 263
+register-item: 264
+complete-sale: permission expired
+complete-sale: ok
+request-sale: 415
+complete-sale: ok
+complete-sale: ok
+request-sale: too cheap price
+register-item: 265
+register-item: 266
+register-item: 267
+request-sale: too expensive price
+complete-sale: permission expired
+register-item: 268
+register-item: too cheap price
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 416
+request-sale: too cheap price
+request-sale: 417
+request-sale: too cheap price
+register-item: 269
+request-sale: too cheap price
+register-item: too cheap price
+request-sale: 418
+request-sale: 419
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: 420
+request-sale: 421
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: unauthorized operation
+register-item: 270
+register-item: 271
+complete-sale: permission expired
+register-item: duplicated item
+complete-sale: permission expired
+register-item: 272
+complete-sale: permission expired
+request-sale: 422
+register-item: duplicated item
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: 273
+request-sale: 423
+request-sale: 424
+register-item: 274
+request-sale: too cheap price
+register-item: 275
+register-item: 276
+request-sale: too cheap price
+register-item: 277
+register-item: 278
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: too expensive price
+request-sale: 425
+request-sale: 426
+register-item: 279
+complete-sale: ok
+complete-sale: permission expired
+register-item: 280
+request-sale: too cheap price
+request-sale: too expensive price
+complete-sale: permission expired
+register-item: 281
+complete-sale: permission expired
+register-item: 282
+register-item: 283
+request-sale: too expensive price
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 284
+complete-sale: permission expired
+register-item: 285
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: too cheap price
+request-sale: 427
+register-item: 286
+register-item: 287
+complete-sale: permission expired
+register-item: 288
+request-sale: 428
+request-sale: too expensive price
+request-sale: 429
+register-item: 289
+request-sale: 430
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 431
+complete-sale: no such sale
+register-item: 290
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+complete-sale: unauthorized operation
+request-sale: too cheap price
+request-sale: 432
+register-item: 291
+register-item: 292
+request-sale: too expensive price
+register-item: 293
+request-sale: too cheap price
+complete-sale: permission expired
+request-sale: 433
+complete-sale: ok
+request-sale: 434
+complete-sale: permission expired
+request-sale: too cheap price
+complete-sale: ok
+request-sale: 435
+request-sale: too expensive price
+request-sale: too cheap price
+register-item: 294
+complete-sale: permission expired
+register-item: 295
+complete-sale: permission expired
+request-sale: 436
+request-sale: too expensive price
+complete-sale: permission expired
+register-item: too cheap price
+request-sale: 437
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: no such sale
+complete-sale: permission expired
+complete-sale: permission expired
+register-item: too cheap price
+request-sale: too expensive price
+request-sale: too expensive price
+request-sale: 438
+register-item: 296
+register-item: 297
+complete-sale: no such sale
+complete-sale: permission expired
+register-item: 298
+request-sale: 439
+request-sale: 440
+complete-sale: ok
+register-item: 299
+request-sale: 441
+request-sale: too cheap price
+request-sale: 442
+request-sale: 443
+register-item: 300
+request-sale: too expensive price
+complete-sale: permission expired
+complete-sale: ok
+complete-sale: permission expired
+complete-sale: permission expired
+request-sale: too expensive price
+register-item: 301
+complete-sale: permission expired
+complete-sale: no such sale
+request-sale: too expensive price
+request-sale: 444
+request-sale: 445
+request-sale: 446
+register-item: 302
+complete-sale: permission expired
+register-item: 303
+complete-sale: permission expired
+complete-sale: no such sale
+request-sale: 447
