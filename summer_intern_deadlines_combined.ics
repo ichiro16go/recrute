@@ -1,0 +1,775 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Recrute CLI//Combined Summer Internship Schedule//JP
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:recrute-0001@local
+DTSTART;VALUE=DATE:20260722
+SUMMARY:【締切】Google - 学生向け採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.google.com/about/careers/applications/internships/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0002@local
+DTSTART;VALUE=DATE:20260723
+SUMMARY:【締切】弁護士ドットコム株式会社 - 
+DESCRIPTION:2weekインターン / 2026/9/3〜9/16\n10：00〜18：00\n※9/16のみ 10：00〜17：00の予定
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0003@local
+DTSTART;VALUE=DATE:20260725
+SUMMARY:【締切】Apple - 学生向け採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.apple.com/jobs/jp/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0004@local
+DTSTART;VALUE=DATE:20260726
+SUMMARY:【締切】株式会社PR TIMES - 【年収550万以上で一発内定】生成AI時代のプロダクト開発経験に挑む27・28卒向け3daysハッカソン
+DESCRIPTION:ハッカソン / 2026/8/12（水）〜2026/8/14（金）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0005@local
+DTSTART;VALUE=DATE:20260728
+SUMMARY:【締切】Meta - 学生向け採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.metacareers.com/students-and-grads
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0006@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】ウェルスナビ株式会社 - 【28卒｜就業型インターン】次世代の金融サービスをエンジニアリングで創る。＜バックエンド・モバイル＞
+DESCRIPTION:就業型インターン / ▼日程\n第1期：2026年07月16日 (木) 〜 2026年08月14日 (金)　\n第2期：2026年08月17日 (月) 〜 2026年09月11日 (金)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0007@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社ナビタイムジャパン - 開発体験
+DESCRIPTION:インターン / ■2026年6月～2026年9月の間の、平日のみ5～15日間\n■各日10:00～17:00\n\n※ご参加いただくスケジュールについては、面接時に相談の上決定します
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0008@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社ナビタイムジャパン - エンジニア体験インターンシップ
+DESCRIPTION:インターン / ■各回3日間のプログラムです\n　8/3（月）～ 8/5（水）\n　8/19（水）  ～   8/21（金）\n8/26（水）～ 8/28（金）\n9/7（月）～ 9/9（水）\n9/16（水）  ～ 9/18（金）\n9/28（月）～ 9/30（水）\n\n■各日10:00～17:00（最終日のみ10:00～18:00）\n※エントリー時に、ご希望の日程をお選びください
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0009@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社enechain - 【2days: 夏季ハッカソン型インターン】エネルギーの未来を、コードで描こう
+DESCRIPTION:2daysインターン, イベント, ハッカソン, 実務体験 / • 1日目：2026年8月29日（土）09:30 〜 \n  • 2日目：2026年8月30日（日）〜17:00
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0010@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社ファンコミュニケーションズ - 9月開催【28卒｜本選考直結】エンジニアSI“機能の先の顧客価値”まで考える。 実装にとどまらない実務体験型インターン
+DESCRIPTION:5daysインターン, インターン, サマーインターン, 実務体験 / 2026年8月31日(月)～9月4日(金)\n（全日程、対面での参加必須ですのでご注意ください）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0011@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】STORES 株式会社 - サマーインターンシップ（新規事業創造型・2days）
+DESCRIPTION:サマーインターン / 日程①\nDay1：8月 6日 (木)\nDay2：8月 7日 (金)\n\n日程②\nDay1：9月7日（月）\nDay2：9月8日（火）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0012@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】STORES 株式会社 - サマーインターンシップ（プロダクト開発型・7days）
+DESCRIPTION:サマーインターン / Day1：8月 20日 (木) 10:00〜19:00\nDay2：8月 21日 (金) 10:00〜19:00\nDay7：8月 26日 (水) 10:00〜19:00\n※Day3-6は、各チームでプロダクト開発に取り組む期間となります
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0013@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社Speee - 【3days】Speee 28卒 インターンシップ
+DESCRIPTION:3days, 3daysインターン, インターン / 2026年7月18日-20日、2026年9月4日-6日
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0014@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社大塚商会 - 【最先端のAI技術で課題を解決】実務レベルの自律型AIエージェントを集中開発出来る8Daysインターン
+DESCRIPTION:インターン / 2026/8/19（水）〜 8/28（金） ※土日除く
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0015@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】franky株式会社 - 【AIを活用し業務改革をリードする長期インターンを募集中！／一部リモートOK】
+DESCRIPTION:インターン, 実務体験, 就業型インターン, 長期インターン / 通年
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0016@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社コロプラ - 【バックエンドエンジニア/5days】現実世界がゲームフィールドに！位置ゲーのバックエンド開発を体験しよう！
+DESCRIPTION:インターン / ・１回目：2026年8月3日(月)～2026年8月7日(金)\n・２回目：2026年9月28日(月)～2026年10月2日(金)\n\n各回5〜10名程度\n※定員に達し次第、受付を終了する場合がございます。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0017@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社kubell（旧 Chatwork株式会社） - 【28卒】⭐️上流〜下流まで一気通貫型で体験⭐️10days サマーインターン｜本選考直結
+DESCRIPTION:インターン / 第1ターム：詳細未定（8月開催予定）\n第2ターム：詳細未定（9月開催予定）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0018@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社ログラス - 【有償5万円】DDD（ドメイン駆動設計）×スクラムの神髄を体験する5日間
+DESCRIPTION:5daysインターン / 全4回実施\n第1ターム　5/21(木)～25(月)\n第2ターム　6/04(木)～08(月)\n第3ターム　6/25(木)～29(月)\n第4ターム　8/13(木)～17(月)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0019@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】株式会社ブレインパッド - 【富士通G/28卒/早期選考直結！】ブレインパッド|課題解決に向き合う機械学習エンジニアの3daysインターンシップ
+DESCRIPTION:インターン / 9/18（金）～9/20（日）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0020@local
+DTSTART;VALUE=DATE:20260731
+SUMMARY:【締切】Amazon Japan - 学生向け採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.amazon.jobs/en/teams/internships-japan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0021@local
+DTSTART;VALUE=DATE:20260802
+SUMMARY:【締切】株式会社バンダイナムコスタジオ - サーバーエンジニア編1dayワークショップ「オンライン対戦ゲームを作ろう！ゲームサーバープログラミングワークショップ」
+DESCRIPTION:1day 仕事体験プログラム, サマーインターン, ワークショップ / 【A日程】2026年7月31日（金）\n【B日程】2026年8月29日（土）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0022@local
+DTSTART;VALUE=DATE:20260803
+SUMMARY:【締切】Microsoft Japan - 学生向け採用ページ確認
+DESCRIPTION:確認 / official careers page: https://careers.microsoft.com/students/us/en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0023@local
+DTSTART;VALUE=DATE:20260805
+SUMMARY:【締切】株式会社ネットドリーマーズ - 【MIXIグループ】3days：AIエンジニアと挑むリアル開発体験
+DESCRIPTION:3daysインターン / 8/4～6、8/18～20、9/1～3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0024@local
+DTSTART;VALUE=DATE:20260806
+SUMMARY:【締切】McKinsey Japan - 採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.mckinsey.com/jp/careers/overview
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0025@local
+DTSTART;VALUE=DATE:20260807
+SUMMARY:【締切】株式会社朝日ネット - 9月開催【体験型★28卒インターン／5Days】Webエンジニア／ISP事業を主軸に自社サービスを展開する上場企業
+DESCRIPTION:5daysインターン, インターン, サマーインターン / 9月14日～18日\n10：00～18：00\n休憩時間：60分、残業なし
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0026@local
+DTSTART;VALUE=DATE:20260809
+SUMMARY:【締切】BCG Japan - 採用ページ確認
+DESCRIPTION:確認 / official careers page: https://careers.bcg.com/global/en/early-careers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0027@local
+DTSTART;VALUE=DATE:20260812
+SUMMARY:【締切】Bain Japan - 採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.bain.com/careers/work-with-us/internships-programs/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0028@local
+DTSTART;VALUE=DATE:20260814
+SUMMARY:【締切】ウェルスナビ株式会社 - 【28卒｜就業型インターン】システム運用の“攻め”と“守り”を学ぶSREインターン
+DESCRIPTION:就業型インターン / ▼日程\n2026年08月24日 (月) 〜 2026年09月18日 (金)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0029@local
+DTSTART;VALUE=DATE:20260814
+SUMMARY:【締切】ウェルスナビ株式会社 - 【28卒｜就業型インターン】チームの生産性・開発体験を向上。仕組み作りでプロダクトを支える＜SWE＞
+DESCRIPTION:就業型インターン / ▼日程\n2026年08月24日 (月) 〜 2026年09月18日 (金)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0030@local
+DTSTART;VALUE=DATE:20260815
+SUMMARY:【締切】AT Kearney Japan - 採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.kearney.com/careers
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0031@local
+DTSTART;VALUE=DATE:20260816
+SUMMARY:【締切】DATUM STUDIO株式会社 - 【5days有給インターン/データスペシャリスト】データ基盤構築〜分析まで一貫して経験！ AWS、最先端のデータテクノロジーを触る5日間。データ業界を牽引する企業で一緒に成長しませんか？
+DESCRIPTION:インターン / 2026年9月3日（木）～9日（水）\n※9月5日（土）・6日（日）を除く5日間
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0032@local
+DTSTART;VALUE=DATE:20260818
+SUMMARY:【締切】Roland Berger Japan - 採用ページ確認
+DESCRIPTION:確認 / official careers page: https://www.rolandberger.com/en/Careers.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0033@local
+DTSTART;VALUE=DATE:20260821
+SUMMARY:【締切】株式会社HRBrain - HRBrain 2days アイデアソン《コードテストなし/交通費支給あり◎》
+DESCRIPTION:イベント, インターン, ワークショップ / 日程①：8月22日 (土)〜8月23日 (日)\n日程②：10月17日(土)〜10月18日 (日)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0034@local
+DTSTART;VALUE=DATE:20260828
+SUMMARY:【締切】株式会社ネットドリーマーズ - 【MIXIグループ】1Day ：netkeibaの現場でコーディング体験
+DESCRIPTION:1dayインターン / 8/12(水) ・8/27(木) ・9/8(火)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0035@local
+DTSTART;VALUE=DATE:20260831
+SUMMARY:【締切】株式会社Hacobu - 【CTO・VPoE参加｜3Days対面】物流DXのリアル課題に挑む課題解決型ハッカソン（28卒エンジニア向け）
+DESCRIPTION:ハッカソン / 2026.09.09（水）〜2026.09.11（金）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0036@local
+DTSTART;VALUE=DATE:20260907
+SUMMARY:【締切】クリエーションライン株式会社 - 28卒★5daysインターン｜AI駆動でWebアプリの開発体験【日当10,000円/交通費宿泊費補助】
+DESCRIPTION:5daysインターン, 職業体験型インターン / 横浜　8/3-8/7\n富山　8/24-28\n富山　8/31-9/4\n横浜　9/14-18\n\n＜タイムスケジュール＞\n10:00〜18:00\n総労働時間：1日あたり32時間\n参加いただく時間は以下の通りです。\n\n・1日目〜4日目　10:00-18:00\n　　　 ＼3日目夕方～懇親会あり／\n・5日目　　　　 09:00-13:00\n\n※状況に応じて多少変更の可能性あり\n契約期間：あり（5日間）
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0037@local
+DTSTART;VALUE=DATE:20260907
+SUMMARY:【締切】株式会社TOKIUM - 【28卒】TOKIUMサマーインターン for Engineers 2026
+DESCRIPTION:インターン, サマーインターン, 就業型インターン / A日程：7/27(月)～7/31(金)\n\nB日程：8/24(月)～8/28(金)\n\nC日程：9/7(月)～9/11(金)\n\nD日程：9/28(月)～10/2(金)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0038@local
+DTSTART;VALUE=DATE:20260914
+SUMMARY:【締切】株式会社ACCESS - 【Elixir未経験歓迎！2日間でIoT開発体験】～お掃除ロボット監視サービス
+DESCRIPTION:インターン / 2026年8月6日（木）～7日（金）9：00～18：30\n2026年9月15日（火）～16日（水）9：00～18：30\n※各回、最終日に懇親会18：30～19：30予定あり
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0039@local
+DTSTART;VALUE=DATE:20260914
+SUMMARY:【締切】株式会社ACCESS - 【Elixir未経験歓迎！2日間でIoT開発体験】～お掃除ロボット監視サービス
+DESCRIPTION:インターン / 2026年8月6日（木）～7日（金）9：00～18：30\n2026年9月15日（火）～16日（水）9：00～18：30\n※各回、最終日に懇親会18：30～19：30予定あり
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0040@local
+DTSTART;VALUE=DATE:20260928
+SUMMARY:【締切】株式会社ACCESS - 【1日でスマートTVのUI開発に挑戦！】～世界レベルのACCESS～
+DESCRIPTION:インターン / 2026年7月31日（金）9:00~18:30       　 　　2026年8月27日（木）9:00~18:30       　　　2026年9月29日（火）900~18:30 　　　　　　※各回、最終日に懇談会18:30~19:30予定あり
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0041@local
+DTSTART;VALUE=DATE:20260928
+SUMMARY:【締切】株式会社ACCESS - 【1日でスマートTVのUI開発に挑戦！】～世界レベルのACCESS～
+DESCRIPTION:インターン / 2026年7月31日（金）9:00~18:30       　 　　2026年8月27日（木）9:00~18:30       　　　2026年9月29日（火）900~18:30 　　　　　　※各回、最終日に懇談会18:30~19:30予定あり
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0042@local
+DTSTART;VALUE=DATE:20260930
+SUMMARY:【締切】ポケットサイン株式会社 - 🌊夏季🌊就業型長期インターン！【4週間～／時給1500円～】自社プロダクト・実践で技術を磨こう！Go・React💻
+DESCRIPTION:インターン / 2026年7月～9月　開始・終了時期は相談可能です！
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0043@local
+DTSTART;VALUE=DATE:20260930
+SUMMARY:【締切】株式会社フィックスターズ - 15days 実践型インターンシップ
+DESCRIPTION:インターン / 通年開催
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0044@local
+DTSTART;VALUE=DATE:20260930
+SUMMARY:【締切】GMOインターネットグループ株式会社 - 新卒年収710万プログラム｜超早期選考
+DESCRIPTION:本選考 / 通年
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0045@local
+DTSTART;VALUE=DATE:20261009
+SUMMARY:【締切】エキサイト株式会社 - フルリモ★ユーザが利用するプロダクトに携わる1ヶ月(月80時間)就業型インターンシップ｜本選考直結【28卒】　（8月〜11月の4ターム開催）
+DESCRIPTION:就業型インターン, 就業型インターン（1ヶ月） / ＜インターン期間＞\n1ヵ月を想定しております。\n\n◼︎ターム1 \n8月3日(月) 〜 8月28日(金)\n◼︎ターム2\n9月1日(火) 〜 9月30日(水)\n◼︎ターム3\n10月1日(木) 〜 10月30日(金)\n◼︎ターム4\n11月2日(月) 〜 11月30日(月)\n\n＜時間＞\n10:00〜18:30\n月間80時間勤務
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0046@local
+DTSTART;VALUE=DATE:20261104
+SUMMARY:【締切】株式会社リクルートホールディングス - 【選考直結型】RECRUIT INTERNSHIP for Data Specialits 2026
+DESCRIPTION:就業型インターン / ・第3ターム：2026年10月13日(火)〜2026年11月13日(金)\n・第4ターム：2026年11月16日(月)〜2026年12月18日(金)\n・第5ターム：2027年1月18日(月)〜2027年2月19日(金)\n\n※上記ターム内で参加が難しい日程がある場合、個別相談させていただきます
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0047@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社MonotaRO - 2027新卒採用 - 技術職(システムエンジニア)
+DESCRIPTION:本選考 / 現在開催中\n(採用枠が埋まり次第、締切予定です)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0048@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社MonotaRO - 【27卒/Tech職/いつでも視聴可】TechWebinar
+DESCRIPTION:説明会 / 開催形式：オンライン/YouTube\n日時：ご都合の良い時間帯にて視聴可能
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0049@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ミラティブ - 【28卒 / 就業型インターン】ソフトウェアエンジニア（バックエンド / Go）
+DESCRIPTION:インターン, 実務体験, 就業型インターン, 就業型インターン（1ヶ月）, 職業体験型インターン, 長期インターン / 2026年7月〜
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0050@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ミラティブ - 【28卒 / 就業型インターン】ソフトウェアエンジニア（Android / Kotlin）
+DESCRIPTION:インターン, 実務体験, 就業型インターン, 就業型インターン（1ヶ月）, 職業体験型インターン, 長期インターン / 2026年7月〜
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0051@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ミラティブ - 【28卒 / 就業型インターン】ソフトウェアエンジニア（Unity）
+DESCRIPTION:インターン, 実務体験, 就業型インターン, 就業型インターン（1ヶ月）, 職業体験型インターン, 長期インターン / 2026年7月〜
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0052@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ミラティブ - 【28卒 / 就業型インターン】インフラエンジニア
+DESCRIPTION:インターン, 実務体験, 就業型インターン, 就業型インターン（1ヶ月）, 職業体験型インターン, 長期インターン / 2026年7月〜
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0053@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ネットドリーマーズ - https://job.mynavi.jp/28/pc/search/corp218401/outline.html
+DESCRIPTION:本選考 / 2026/10～
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0054@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ヤプリ - 【就業型インターンシップ】データサイエンティスト
+DESCRIPTION:インターン / 通年募集
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0055@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ヤプリ - 【就業型インターンシップ】サーバーサイドエンジニア
+DESCRIPTION:インターン / 通年募集
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0056@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ヤプリ - 【就業型インターンシップ】モバイルエンジニア
+DESCRIPTION:インターン / 通年募集
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0057@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ヤプリ - 【就業型インターンシップ】インフラエンジニア（SRE）
+DESCRIPTION:インターン / 通年募集
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0058@local
+DTSTART;VALUE=DATE:20261231
+SUMMARY:【締切】株式会社ヤプリ - 【就業型インターンシップ】フロントエンドエンジニア
+DESCRIPTION:インターン / 通年募集
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0059@local
+DTSTART;VALUE=DATE:20270131
+SUMMARY:【締切】株式会社ABEJA - ＜通年インターン＞Physical AI ロボット・メカニカルエンジニア
+DESCRIPTION:長期インターン / 2026/6~2027/2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0060@local
+DTSTART;VALUE=DATE:20270131
+SUMMARY:【締切】株式会社ABEJA - ＜通年インターン＞フルスタックエンジニア（ソリューションエンジニア）
+DESCRIPTION:長期インターン / 2026/6~2027/2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0061@local
+DTSTART;VALUE=DATE:20270131
+SUMMARY:【締切】株式会社ABEJA - ＜通年インターン＞データサイエンティスト
+DESCRIPTION:長期インターン / 2026/6~2027/2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0062@local
+DTSTART;VALUE=DATE:20270326
+SUMMARY:【締切】フラー株式会社 - 【27卒】ソフトウェアエンジニア
+DESCRIPTION:本選考 / 通年
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0063@local
+DTSTART;VALUE=DATE:20270331
+SUMMARY:【締切】Sansan株式会社 - エンジニア職実務体験型有給インターン -Sansan Internship-
+DESCRIPTION:インターン / 2026年5月〜　1カ月もしくは2週間\n※ 開始日程、実施期間については応相談
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0064@local
+DTSTART;VALUE=DATE:20270331
+SUMMARY:【締切】カラビナテクノロジー株式会社 - 👨‍💻エンジニアアルバイト募集👩‍💻
+DESCRIPTION:就業型インターン / 通年採用
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0065@local
+DTSTART;VALUE=DATE:20270331
+SUMMARY:【締切】STORES 株式会社 - テクノロジーエキスパート 中長期実務インターン
+DESCRIPTION:就業型インターン / 随時
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0066@local
+DTSTART;VALUE=DATE:20270331
+SUMMARY:【締切】STORES 株式会社 - 新卒採用｜テクノロジーエキスパート
+DESCRIPTION:本選考 / 通年
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0067@local
+DTSTART;VALUE=DATE:20270331
+SUMMARY:【締切】STORES 株式会社 - 新卒採用｜総合職（ビジネス×テクノロジー）
+DESCRIPTION:本選考 / 通年
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0068@local
+DTSTART;VALUE=DATE:20270331
+SUMMARY:【締切】カラビナテクノロジー株式会社 - 👨‍💻有給インターン募集！※夏季インターン同時募集！
+DESCRIPTION:就業型インターン / 通年採用
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0069@local
+DTSTART;VALUE=DATE:20270331
+SUMMARY:【締切】カラビナテクノロジー株式会社 - 👨‍💻新卒エンジニア募集　※有給インターンからも可能
+DESCRIPTION:本選考 / 通年採用
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recrute-0070@local
+DTSTART;VALUE=DATE:20270630
+SUMMARY:【締切】株式会社Relic - ぜひ参加してほしい！新規事業開発のRelic【28卒｜特別オンライン会社説明会】- 現役エンジニアに直接質問OK👍
+DESCRIPTION:説明会 / 毎週水曜日（オンライン）\n14:00〜15:00
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:締切1週間前
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
